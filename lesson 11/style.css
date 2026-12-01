@@ -1,0 +1,42 @@
+body{
+
+    background-color: bisque;
+}
+
+
+h1 {
+    color: blue;
+    font-size: 20px;
+
+    margin: 25px 50px 75px;
+}
+
+/*
+div {
+    height: 200px;
+    width: 50%;
+    background-color: aquamarine;
+    padding: 50px 30px 50px 80px;
+}
+*/
+
+div{
+    width: 300px;
+    border: 15px solid green;
+    padding: 50px;
+    margin: 20px;
+
+}
+
+p{
+
+    color: rgb(143 56 67 );
+
+}
+
+p{
+    color: brown;
+}
+p{
+    background-color: antiquewhite;
+}
