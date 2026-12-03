@@ -1,0 +1,51 @@
+h1{
+    color: rgb(104, 205, 230);
+    letter-spacing: 20px;
+    word-spacing: 20px;
+}
+p{
+    text-indent: 50px;
+    color: rgb(37, 161, 103);
+}
+h2{
+    text-decoration: overline;
+    color: rgb(26, 25, 105);
+
+}
+h3{
+    text-decoration: underline;
+    color: rgb(26, 25, 105);
+}
+h4{
+    text-decoration: line-through;
+    color: rgb(26, 25, 105);
+}
+#oblique {
+    font-style: oblique;
+    font-weight: bold;
+    color: rgb(208, 212, 76);
+}
+
+#italic {
+    font-style: italic;
+    font-weight: 900;
+    color: rgb(208, 212, 76);
+}
+
+#normal {
+    font-style: normal;
+    font-weight: normal;
+    color: rgb(208, 212, 76);
+}
+a:link{
+    color: red;
+}
+a:visited{
+    color: green;
+}
+a:active{
+    color: blue;
+}
+a:hover{
+    color: hotpink;
+}
