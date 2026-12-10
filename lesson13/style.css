@@ -1,86 +1,53 @@
+ul{
+    list-style-type:none;
+    background-color: #f1f1f1;
+    font-size: 20px;
+    padding: 15px 25px;
+    border: 2px solid grey;
 
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f0f2f5;
-    margin: 0;
-    padding: 30px;
-    text-align: center;
+}
+ul li{
+    padding: 8px 16px;
+    border-bottom: 1px solid grey;
 }
 
-
-h3 {
-    color: #263238;
-    font-size: 25px;
-    text-align: center;
-    margin-bottom: 40px;
+ol{
+    list-style-type: upper-roman;
+    background: #e89e9e; 
+    padding: 15px;
 }
-
-
-form {
-    width: 300px;
-    margin: 30px auto;
-    padding: 25px;
-    border-radius: 12px;
-    text-align: left;
-}
-
-
-form:nth-of-type(1) {
-    background-color: #dbeafe;
-    border: 2px solid #2563eb;
-}
-
-
-form:nth-of-type(2) {
-    background-color: #dcfce7;
-    border: 2px solid #16a34a;
-}
-
-
-form:nth-of-type(3) {
-    background-color: #fce7f3;
-    border: 2px solid #db2777;
-}
-
-
-form:nth-of-type(4) {
-    background-color: #ede9fe;
-    border: 2px solid #7c3aed;
-}
-
-label {
-    font-weight: bold;
-    color: #333;
-    display: inline-block;
-    margin-bottom: 5px;
-}
-
-
-input {
-    width: 90%;
+ol li{
+    background: #e89e9e;
     padding: 10px;
-    margin-bottom: 12px;
-    border: 1px solid #aaa;
-    border-radius: 6px;
-    outline: none;
+    margin-left: 30px;
 }
-
-
-input:focus {
-    border: 2px solid #2563eb;
+td , th {
+    border: 1px solid #eee;
+    padding: 15px;
 }
-
-
-button {
-    padding: 10px 25px;
-    border: none;
-    border-radius: 6px;
-    background-color: #263238;
-    color: white;
-    font-size: 15px;
-    cursor: pointer;
+table{
+    border-collapse: collapse;
 }
-
-button:hover {
-    background-color: #475569;
+tbody :nth-child(odd){
+    background-color: #dcaed4;
+}
+tbody :nth-child(even){
+    background-color: #e9a2ed;
+}
+div{
+    overflow: auto;
+    background-color: rgb(212, 168, 115);
+    width: 200px;
+    height: 200px;
+}
+table{
+    border-collapse:collapse ;
+    width: 100%;
+}
+th , td {
+    text-align: left;
+    padding: 10px;
+}
+tr:nth-child(even){
+    background-color: bisque;
 }
