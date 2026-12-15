@@ -1,0 +1,44 @@
+article p{
+    background: rgb(223, 223, 162);
+    color: rgb(230, 107, 107);
+    padding: 20px;
+
+}
+article > p {
+    background: rgb(224, 156, 221);
+    color: bisque;
+
+}
+article ~ p{
+    background: rgb(135, 225, 236);
+    color: blue;
+    padding: 20px;
+}
+article + p{
+    background: rgb(240, 196, 116);
+    color: brown;
+}
+input:out-of-range{
+    border:3px solid red ;
+}
+span:first-of-type{
+    background-color: black;
+    color: white;
+}
+form{
+    margin-top: 20px;
+}
+input:valid{
+    border: 2px solid red;
+}
+
+input:invalid {
+    border:2px solid green;
+
+}
+div{
+    background-color: green;
+    color: black;
+    padding: 20px;
+    opacity: 0,5;
+}
